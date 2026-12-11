@@ -9,6 +9,6 @@ redirect_from:
 ---
 
 <br />
-<iframe src="/files/2026_CV.pdf" title="Keshara Weerasinghe's 2026 CV" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="/files/2026_CV_Industry.pdf" title="Keshara Weerasinghe's 2026 CV" width="100%" height="600" frameborder="0"></iframe>
 
-[Download the 2026 CV (PDF)](/files/2026_CV.pdf).
+[Download the 2026 CV (PDF)](/files/2026_CV_Industry.pdf).
