@@ -3,7 +3,7 @@ layout: archive
 title: "Experience"
 permalink: /experience/
 author_profile: true
-show_meta_experience: false
+show_meta_experience: true
 ---
 
 {% if page.show_meta_experience %}
